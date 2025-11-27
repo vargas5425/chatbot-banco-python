@@ -1,0 +1,14 @@
+#PASOS PARA INICIAR EL PROYECTO
+#deben crear un archivo en la raíz llamado .env y agregar las siguientes variables de entorno
+#GROQ_API_KEY="clave de la api groq"
+#deben crear una carpeta training_data y agregar un archivo llamado trainig_data.pkl
+#la apigroq la obtiene creandose una cuenta https://console.groq.com/ o pregunte a chatgpt
+#deben tener una carpeta llamada data
+
+#no olvidarse de instalar las librerias
+#pip install -r requirements.txt
+#ACTIVAR EL ENTORNO VIRTUAL
+#venv\Scripts\activate
+#MIGRAR JSON A SQLITE solo la primera vez
+#python database/database.py
+#hacer tablas sorteo, participante, usuarios y wishlist

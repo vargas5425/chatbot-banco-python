@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Perfil - Banco Virtual</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        padding: 20px;
+      }
+
+      .profile-container {
+        max-width: 600px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        padding: 40px;
+      }
+
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #e1e5e9;
+      }
+
+      .logo h1 {
+        color: #333;
+        font-size: 28px;
+        font-weight: 600;
+      }
+
+      .nav-links a {
+        margin-left: 20px;
+        color: #667eea;
+        text-decoration: none;
+        font-weight: 500;
+      }
+
+      .nav-links a:hover {
+        text-decoration: underline;
+      }
+
+      .profile-info {
+        margin-bottom: 30px;
+      }
+
+      .info-group {
+        margin-bottom: 20px;
+        padding: 15px;
+        background: #f8f9fa;
+        border-radius: 8px;
+      }
+
+      .info-label {
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 5px;
+      }
+
+      .info-value {
+        color: #666;
+      }
+
+      .actions {
+        text-align: center;
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 1px solid #e1e5e9;
+      }
+
+      .btn-logout {
+        padding: 10px 20px;
+        background: #dc3545;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-block;
+      }
+
+      .btn-logout:hover {
+        background: #c82333;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="profile-container">
+      <div class="header">
+        <div class="logo">
+          <h1>Mi Perfil</h1>
+        </div>
+        <div class="nav-links">
+          <a href="/"> Inicio</a>
+          <a href="/logout" class="btn-logout"> Cerrar Sesión</a>
+        </div>
+      </div>
+
+      <div class="profile-info">
+        <div class="info-group">
+          <div class="info-label">Nombre Completo</div>
+          <div class="info-value">{{ user.nombre }}</div>
+        </div>
+
+        <div class="info-group">
+          <div class="info-label">Correo Electrónico</div>
+          <div class="info-value">{{ user.email }}</div>
+        </div>
+
+        {% if user.telefono %}
+        <div class="info-group">
+          <div class="info-label">Teléfono</div>
+          <div class="info-value">{{ user.telefono }}</div>
+        </div>
+        {% endif %}
+
+        <div class="info-group">
+          <div class="info-label">Fecha de Registro</div>
+          <div class="info-value">{{ user.fecha_registro }}</div>
+        </div>
+
+        {% if user.ultimo_login %}
+        <div class="info-group">
+          <div class="info-label">Último Acceso</div>
+          <div class="info-value">{{ user.ultimo_login }}</div>
+        </div>
+        {% endif %}
+      </div>
+
+      <div class="actions">
+        <p>¿Necesitas ayuda? Nuestro asistente virtual está disponible 24/7</p>
+        <a
+          href="/"
+          class="btn-logout"
+          style="background: #667eea; margin-top: 15px"
+        >
+          Ir al Chatbot</a
+        >
+      </div>
+    </div>
+  </body>
+</html>

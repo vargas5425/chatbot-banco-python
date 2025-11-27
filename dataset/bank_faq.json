@@ -1,0 +1,759 @@
+{
+    "intents": [
+        {
+            "tag": "saludo",
+            "patterns": [
+                "hola",
+                "buenos dias",
+                "buenas tardes",
+                "que tal",
+                "saludos",
+                "que onda",
+                "como estas",
+                "hola que tal",
+                "buen dia",
+                "que hay",
+                "hola hay alguien ahi",
+                "que haces"
+            ],
+            "responses": [
+                "Hola, bienvenido al Banco Solidario de Bolivia. ¿En que puedo ayudarte hoy?"
+            ]
+        },
+        {
+            "tag": "despedida",
+            "patterns": [
+                "adios",
+                "chao",
+                "nos vemos",
+                "gracias",
+                "hasta luego",
+                "hasta pronto",
+                "muchas gracias por tu ayuda",
+                "fue de gran ayuda",
+                "fin",
+                "ya me voy",
+                "me despido",
+                "te agradezco la ayuda",
+                "gracias por todo"
+            ],
+            "responses": [
+                "Adios, que tengas un excelente dia.",
+                "Hasta luego, fue un gusto ayudarte.",
+                "Gracias por comunicarte con nosotros, vuelve cuando necesites.",
+                "Con gusto, cuídate y que tengas un gran dia."
+            ]
+        },
+        {
+            "tag": "cuentas",
+            "patterns": [
+                "abrir una cuenta",
+                "requisitos para abrir una cuenta",
+                "como crear una cuenta",
+                "quiero abrir una cuenta",
+                "abrir cuenta en linea",
+                "tipos de cuentas",
+                "cuentas disponibles",
+                "que tipo de cuentas ofrecen",
+                "cuentas de ahorro",
+                "cuentas corrientes",
+                "cuentas para empresas",
+                "cuentas para personas",
+                "cuentas en dolares",
+                "cuentas en bolivianos",
+                "cuentas sin comision",
+                "cuentas con beneficios",
+                "quiero saber sobre las cuentas de ahorro",
+                "quiero saber sobre las cuentas corrientes",
+                "informacion sobre cuentas de ahorro",
+                "informacion sobre cuentas corrientes",
+                "diferencia entre cuenta de ahorro y cuenta corriente",
+                "beneficios de una cuenta de ahorro",
+                "beneficios de una cuenta corriente",
+                "ventajas de una cuenta de ahorro",
+                "ventajas de una cuenta corriente",
+                "caracteristicas de una cuenta de ahorro",
+                "caracteristicas de una cuenta corriente"
+            ],
+            "responses": [
+                "Ofrecemos cuentas de ahorro (con intereses para ahorros) y cuentas corrientes (con chequera para pagos frecuentes). Requisitos: CI vigente, factura de servicios y depósito inicial de 10 USD."
+            ]
+        },
+        {
+            "tag": "cuentas_menores",
+            "patterns": [
+                "cuenta hijo",
+                "cuenta para mi hijo",
+                "cuenta de ahorro para mi hijo",
+                "cuenta para mi hija",
+                "cuenta de ahorro para mi hija",
+                "cuenta para menor",
+                "cuenta para menores",
+                "abrir cuenta menor",
+                "abrir cuenta para menor",
+                "como abrir una cuenta para menores",
+                "requisitos para abrir una cuenta para un menor",
+                "cuenta de ahorro para menores de edad",
+                "cuenta para un niño",
+                "cuenta para una niña",
+                "cuenta para un adolescente",
+                "cuenta para un menor",
+                "cuenta infantil",
+                "cuenta juvenil",
+                "cuenta para jovenes",
+                "cuenta para estudiantes",
+                "cuenta para niños",
+                "cuenta para niñas",
+                "cuenta para niños y adolescentes",
+                "cuenta para menores de edad",
+                "cuenta para menores de 18 años",
+                "costos de mantenimiento de cuenta para menores",
+                "beneficios de cuenta para menores"
+            ],
+            "responses": [
+                "Para cuentas de menores se requiere: presencia del tutor legal, CI de ambos, depósito inicial de 10 USD. Sin costo de mantenimiento y con tasas preferenciales."
+            ]
+        },
+
+        {
+            "tag": "negacion_servicios",
+            "patterns": [
+                "no quiero abrir una cuenta",
+                "como no abrir una cuenta",
+                "no me interesa una tarjeta de credito",
+                "no deseo obtener una tarjeta",
+                "no necesito una cuenta bancaria",
+                "no estoy interesado en cuentas",
+                "quiero evitar tarjetas de credito",
+                "no deseo obtener una tarjeta de debito"
+            ],
+            "responses": [
+                "Entiendo, no hay problema. No es obligatorio abrir una cuenta o tarjeta. ¿Hay algo mas en lo que pueda ayudarte?",
+                "Perfecto, respetamos tu decision. Si algun dia cambias de opinion, puedes iniciar el tramite facilmente en linea o en sucursal."
+            ]
+        },
+        {
+            "tag": "prestamos",
+            "patterns": [
+                "solicitar un prestamo",
+                "requisitos para prestamos",
+                "como obtener un prestamo",
+                "tasa de interes de prestamos",
+                "quiero un prestamo",
+                "necesito un prestamo",
+                "como puedo obtener un prestamo",
+                "donde solicitar un prestamo",
+                "cuales son los requisitos para un prestamo",
+                "que documentos necesito para un prestamo",
+                "que prestamo debo elegir",
+                "prestamos personales",
+                "como obtener un prestamo personal",
+                "como obtener un prestamo hipotecario",
+                "como obtener un prestamo automotriz",
+                "requisitos para un prestamo personal",
+                "requisitos para un prestamo hipotecario",
+                "requisitos para un prestamo automotriz",
+                "prestamo hipotecario",
+                "prestamo automotriz",
+                "informacion sobre prestamos",
+                "tipos de prestamos",
+                "que prestamos tienen",
+                "que prestamos ofrecen",
+                "plazo de prestamos",
+                "cuotas de prestamos",
+                "garantias para prestamo",
+                "prestamo sin garantia",
+                "prestamo rapido",
+                "prestamo inmediato",
+                "refinanciar prestamo",
+                "consolidar prestamos",
+                "unificar prestamos",
+                "prestamo de consumo",
+                "prestamo para negocio",
+                "credito bancario",
+                "simulador de prestamos",
+                "calcular prestamo",
+                "calculo de cuotas",
+                "aprobacion de prestamo",
+                "evaluacion crediticia",
+                "prestamo pre aprobado",
+                "ampliar prestamo",
+                "prestamo adicional",
+                "prestamo con garantia",
+                "prestamo estudiantil",
+                "prestamos para estudiantes",
+                "prestamo para universidad",
+                "prestamo para estudios",
+                "financiamiento para estudios",
+                "prestamo para la universidad",
+                "ofrecen prestamo estudiantil",
+                "prestamos para estudiantes universitarios",
+                "como puedo obtener un prestamo estudiantil",
+                "requisitos prestamo estudiante",
+                "prestamo para pagar la universidad",
+                "ayuda financiera para estudiantes",
+                "financiamiento para estudiantes"
+            ],
+            "responses": [
+                "Ofrecemos varios tipos de préstamos:\n1. Personales: desde 500 hasta 20,000 USD\n2. Hipotecarios: hasta 150,000 USD a 20 años\n3. Automotrices: hasta 30,000 USD a 5 años\n4. Estudiantiles: hasta 15,000 USD\n\nRequisitos básicos: comprobante de ingresos, CI y buen historial crediticio. Tasas desde 6% anual."
+            ]
+        },
+        {
+            "tag": "tarjetas",
+            "patterns": [
+                "solicitar una tarjeta de credito",
+                "requisitos para tarjeta de credito",
+                "tarjetas de credito",
+                "quiero una tarjeta de credito",
+                "como pido una tarjeta",
+                "tipos de tarjetas",
+                "qué tipos de tarjetas ofrecen",
+                "qué tarjeta puedo sacar",
+                "tienen tarjetas de crédito",
+                "tienen tarjetas de débito",
+                "cuáles son las tarjetas disponibles",
+                "ofrecen tarjetas Visa o Mastercard",
+                "qué tarjeta me recomiendan",
+                "cuánto es la tasa de interés de las tarjetas",
+                "solicitar tarjeta de debito",
+                "como obtener tarjeta de debito",
+                "quiero una tarjeta de debito",
+                "requisitos para tarjeta de debito",
+                "costo de tarjeta de debito"
+            ],
+            "responses": [
+                "Ofrecemos tarjetas Visa y Mastercard, tanto de débito como de crédito. Para tarjeta de débito solo necesitas una cuenta activa y tu C.I. Para tarjeta de crédito se requiere ingreso mínimo de 300 USD y buen historial crediticio. Las tasas anuales van del 5% al 20%."
+            ]
+        },
+        {
+            "tag": "otros_tarjetas",
+            "patterns": [
+                "costo de tarjeta de debito o credito",
+                "activar tarjeta de debito o credito",
+                "perdida de tarjeta de debito o credito",
+                "bloquear tarjeta de debito o credito"
+            ],
+            "responses": [
+                "Para activar tu tarjeta, utiliza cualquier cajero del banco o la app movil. Si necesitas ayuda, puedo guiarte paso a paso.",
+                "Si perdiste tu tarjeta, bloquéala de inmediato en la app y luego solicita reposición en sucursal.",
+                "Para bloquear tu tarjeta, usa nuestra app móvil o llama al servicio al cliente las 24 horas."
+            ]
+        },
+        {
+            "tag": "sucursales_horarios",
+            "patterns": [
+                "horario de atencion",
+                "a que hora abren",
+                "a que hora cierran",
+                "horario de sucursales",
+                "horario de servicio",
+                "abren los sabados",
+                "abren los domingos",
+                "horario de fin de semana",
+                "donde estan ubicados",
+                "direccion de sucursales",
+                "sucursal mas cercana",
+                "ubicacion de oficinas",
+                "como llego a una sucursal",
+                "sucursales en bolivia",
+                "sucursales en la paz",
+                "sucursales en santa cruz",
+                "sucursales en cochabamba",
+                "sucursales en oruro",
+                "sucursales en sucre",
+                "sucursales en tarija",
+                "sucursales en potosi",
+                "sucursales en trinidad",
+                "sucursales en cobija", 
+                "sucursales en yacuiba",
+                "sucursales en uyuni",
+                "sucursales en san ignacio",
+                "sucursales en san julian",
+                "sucursales en warnes"
+            ],
+            "responses": [
+                "Tenemos sucursales en todas las capitales departamentales. Horario: lunes a viernes 9:00-16:00, sábados 9:00-12:00. Cerrado domingos y feriados."
+            ]
+        },
+        {
+            "tag": "transferencias",
+            "patterns": [
+                "hacer una transferencia",
+                "transferir dinero",
+                "costo de transferencias",
+                "transferencia bancaria",
+                "transferencia internacional",
+                "transferencia nacional",
+                "tiempo de transferencia",
+                "requisitos para transferencias",
+                "como hacer una transferencia",
+                "transferencias en linea",
+                "transferencias desde la app",
+                "transferencias desde el portal web",
+                "transferencias entre bancos",
+                "transferencias entre cuentas"
+            ],
+            "responses": [
+                "Transferencias nacionales: sin costo entre cuentas del banco, 0.50 USD a otros bancos. Transferencias internacionales: 1% del monto. Necesitas: número de cuenta, nombre del beneficiario y banco receptor."
+            ]
+        },
+        {
+            "tag": "seguridad_fraude",
+            "patterns": [
+                "seguridad en linea",
+                "mi cuenta esta segura",
+                "consejos de seguridad",
+                "phishing",
+                "robo de identidad",
+                "reportar fraude",
+                "me estafaron",
+                "cargo no reconocido",
+                "robo de tarjeta"
+            ],
+            "responses": [
+                "Para casos de fraude o cargos no reconocidos, llama inmediatamente al 800-10-8000. Nunca compartas tu clave o PIN, el banco nunca pedirá datos personales por correo o mensaje."
+            ]
+        },
+        {
+            "tag": "atencion_cliente",
+            "patterns": [
+                "numero de telefono",
+                "contactar a un asesor",
+                "servicio al cliente",
+                "correo electronico del banco",
+                "telefono de ayuda",
+                "tengo un problema",
+                "mi cuenta no funciona",
+                "no puedo acceder",
+                "ayuda",
+                "hacer una queja",
+                "presentar una reclamacion",
+                "reportar un problema",
+                "donde reclamo"
+            ],
+            "responses": [
+                "Contacta a nuestro servicio al cliente al 800-10-8000 o soporte@bancodigital.com.bo. Para reclamos específicos, escribe a reclamos@bancodigital.com.bo o visita una sucursal."
+            ]
+        },
+        {
+            "tag": "consultas_cajeros",
+            "patterns": [
+                "consultar saldo",
+                "cuanto dinero tengo",
+                "revisar mi balance",
+                "estado de cuenta",
+                "cajero automatico cerca",
+                "donde hay cajeros",
+                "retiros de efectivo",
+                "cajeros sin comision"
+            ],
+            "responses": [
+                "Consulta tu saldo gratis por app/web o cajeros. Retiros sin costo en cajeros propios, 1 USD en otros bancos. Ubica el cajero más cercano en nuestra app."
+            ]
+        },
+        {
+            "tag": "fraude",
+            "patterns": [
+                "reportar fraude",
+                "me estafaron",
+                "cargo no reconocido",
+                "robo de tarjeta"
+            ],
+            "responses": [
+                "Si detectas un fraude o cargo no reconocido, llama inmediatamente al 800-10-8000 o bloquea tu tarjeta desde la app.",
+                "Nuestro equipo de seguridad esta disponible 24 horas para asistirte con fraudes o robos de tarjeta."
+            ]
+        },
+        {
+            "tag": "inversiones_cambios",
+            "patterns": [
+                "opciones de inversion",
+                "como invertir",
+                "fondos de inversion",
+                "plazos fijos",
+                "tipo de cambio",
+                "cambiar dolares a bolivianos",
+                "divisas",
+                "valor del euro"
+            ],
+            "responses": [
+                "Inversiones desde 100 USD en plazos fijos (6% anual) y fondos de inversión. Tipo de cambio: 1 USD = 6.96 BOB (compra) / 6.86 BOB (venta)."
+            ]
+        },
+        {
+            "tag": "problema",
+            "patterns": [
+                "tengo un problema",
+                "mi cuenta no funciona",
+                "no puedo acceder",
+                "ayuda"
+            ],
+            "responses": [
+                "Por favor, especifica el tipo de problema que tienes (acceso, transferencia, tarjeta, etc.) para poder ayudarte.",
+                "Tambien puedes comunicarte al 800-10-8000 para soporte tecnico inmediato."
+            ]
+        },
+        {
+            "tag": "reclamaciones",
+            "patterns": [
+                "hacer una queja",
+                "presentar una reclamacion",
+                "reportar un problema",
+                "donde reclamo"
+            ],
+            "responses": [
+                "Puedes registrar una queja o reclamo en linea en nuestra web o presencialmente en sucursal. Un asesor te dara seguimiento.",
+                "Tambien puedes escribirnos a reclamos@bancodigital.com.bo con los detalles de tu caso."
+            ]
+        },
+        {
+            "tag": "pagos",
+            "patterns": [
+                "pagar servicios",
+                "pagar luz",
+                "pagar internet",
+                "pagar agua",
+                "pago de facturas",
+                "pagos recurrentes",
+                "programar pagos",
+                "pagos automaticos",
+                "automatizar pagos"
+            ],
+            "responses": [
+                "Paga servicios básicos por app/web con número de referencia. Programa pagos automáticos sin costo adicional configurando monto y frecuencia."
+            ]
+        },
+        {
+            "tag": "bloqueo_tarjeta",
+            "patterns": [
+                "bloquear mi tarjeta",
+                "me robaron la tarjeta",
+                "perdi mi tarjeta",
+                "cancelar mi tarjeta"
+            ],
+            "responses": [
+                "Para bloquear tu tarjeta llama al 800-10-8000 o usa la opcion 'Bloquear Tarjeta' en la app movil.",
+                "El bloqueo es inmediato y sin costo. Luego puedes solicitar una nueva por 5 USD."
+            ]
+        },
+        {
+            "tag": "acceso",
+            "patterns": [
+                "olvide mi contrasena",
+                "cambiar mi contrasena",
+                "no puedo iniciar sesion",
+                "restablecer contrasena"
+            ],
+            "responses": [
+                "Restablece tu contraseña desde la opción 'Olvidé mi contraseña' en la página de inicio. Por seguridad, solo usamos canales oficiales, nunca correo."
+            ]
+        },
+        {
+            "tag": "oportunidades",
+            "patterns": [
+                "vacantes disponibles",
+                "trabajar en el banco",
+                "bolsa de trabajo",
+                "oportunidades de empleo",
+                "promociones actuales",
+                "ofertas del banco",
+                "descuentos con tarjeta",
+                "promos"
+            ],
+            "responses": [
+                "Revisa vacantes en www.bancodigital.com.bo/trabaja-con-nosotros. Para promociones y descuentos en comercios de Santa Cruz, La Paz y Cochabamba, consulta nuestra app."
+            ]
+        },
+        {
+            "tag": "productos_adicionales",
+            "patterns": [
+                "hipoteca",
+                "prestamo hipotecario",
+                "comprar una casa",
+                "requisitos hipoteca",
+                "depositar un cheque",
+                "cobrar un cheque",
+                "cheques de caja",
+                "chequera",
+                "seguros del banco",
+                "seguro de auto",
+                "seguro de vida",
+                "seguro de casa"
+            ],
+            "responses": [
+                "Ofrecemos: 1) Hipotecas desde 5,000 USD a 20 años (6% anual), 2) Seguros de vida/auto/vivienda desde 10 USD/mes, 3) Servicios de cheques en ventanilla con documento de identidad."
+            ]
+        },
+        {
+            "tag": "inactividad",
+            "patterns": [
+                "estas ahi",
+                "sigues activo",
+                "no me contestas",
+                "hola otra vez"
+            ],
+            "responses": [
+                "Hola, sigo aqui. ¿En que puedo ayudarte?",
+                "Si, estoy activo. ¿Tienes otra consulta?",
+                "Disculpa la demora, ¿en que mas puedo asistirte?"
+            ]
+        },
+        {
+            "tag": "costos_beneficios",
+            "patterns": [
+                "comisiones por transferencia",
+                "cobran por retiro",
+                "costo de la tarjeta",
+                "anualidad",
+                "beneficios de ser cliente",
+                "por que elegir este banco",
+                "ventajas de sus servicios",
+                "que me ofrecen"
+            ],
+            "responses": [
+                "Beneficios: cuentas en dólares, préstamos rápidos, app móvil y descuentos en comercios. Costos: débito gratis, crédito 10 USD/año, transferencias 0.50 USD, retiros otros bancos 1 USD."
+            ]
+        },
+        {
+            "tag": "pagos_programados",
+            "patterns": [
+                "pagos recurrentes",
+                "programar pagos",
+                "pagos automaticos",
+                "automatizar pagos"
+            ],
+            "responses": [
+                "Puedes programar pagos automaticos en la app o web. Ideal para servicios basicos o prestamos.",
+                "Solo configura el monto, fecha y frecuencia, y el sistema realizara los pagos por ti sin costo adicional."
+            ]
+        },
+        {
+            "tag": "banca_digital",
+            "patterns": [
+                "como usar la app",
+                "como instalar la app",
+                "donde descargar la aplicacion",
+                "problemas con la app",
+                "funciona la app",
+                "banca por internet",
+                "banca movil",
+                "banca en linea",
+                "activar banca digital",
+                "como acceder a mi cuenta online",
+                "que puedo hacer en la app",
+                "servicios disponibles en la app",
+                "token digital",
+                "token movil",
+                "activar token",
+                "generar token",
+                "aplicacion del banco",
+                "app del banco",
+                "portal web",
+                "sitio web del banco",
+                "pagina web",
+                "instalar aplicacion",
+                "actualizar app",
+                "version de la app"
+            ],
+            "responses": [
+                "Nuestra app está disponible en App Store y Google Play. Permite: transferencias, pagos, consultas de saldo, token digital, bloqueo de tarjetas y más. Para activar, descarga la app y regístrate con tu CI y número de cuenta. Soporte técnico 24/7."
+            ]
+        },
+        {
+            "tag": "documentos_certificados",
+            "patterns": [
+                "necesito un certificado bancario",
+                "solicitar certificado",
+                "carta de referencia",
+                "constancia bancaria",
+                "estado de cuenta certificado",
+                "certificado de cuenta",
+                "carta para visa",
+                "certificado para embajada",
+                "documentos para tramites",
+                "cuanto cuesta un certificado",
+                "tiempo para certificado bancario",
+                "solicitar documentos bancarios",
+                "certificado de saldo",
+                "certificado de deuda",
+                "historial crediticio",
+                "reporte crediticio",
+                "referencias bancarias",
+                "documentos oficiales",
+                "carta de no adeudo",
+                "certificado de movimientos"
+            ],
+            "responses": [
+                "Ofrecemos certificados bancarios (15 USD), cartas de referencia (10 USD) y estados de cuenta certificados (5 USD). Solicítalos en sucursal con tu CI o por la app. Tiempo de entrega: 24-48 horas hábiles. Para trámites urgentes consulta por servicio express."
+            ]
+        },
+        {
+            "tag": "divisas",
+            "patterns": [
+                "cambiar dolares",
+                "cambiar euros",
+                "tipo de cambio actual",
+                "valor del dolar",
+                "valor del euro",
+                "cambio de moneda",
+                "comprar dolares",
+                "vender dolares",
+                "cotizacion del dolar",
+                "cotizacion de monedas",
+                "cambio preferencial",
+                "descuento en cambio",
+                "cambiar moneda extranjera",
+                "casa de cambio",
+                "mejor tipo de cambio",
+                "cambio del dia",
+                "tasa de cambio",
+                "conversion de moneda",
+                "dolares a bolivianos",
+                "bolivianos a dolares"
+            ],
+            "responses": [
+                "Ofrecemos cambio de divisas (USD, EUR) con tasas preferenciales. Tipo de cambio actual: USD 1 = 6.96 BOB (compra) / 6.86 BOB (venta). Para montos mayores a 5000 USD, consulta por tasas especiales. Servicio disponible en todas las sucursales."
+            ]
+        },
+        {
+            "tag": "beneficios_fidelidad",
+            "patterns": [
+                "puntos del banco",
+                "programa de puntos",
+                "beneficios de tarjeta",
+                "descuentos especiales",
+                "club de beneficios",
+                "millas aereas",
+                "programa de recompensas",
+                "cashback",
+                "devolucion de dinero",
+                "beneficios por antiguedad",
+                "cliente preferencial",
+                "ventajas cliente premium",
+                "acumular puntos",
+                "canjear puntos",
+                "puntos vencidos",
+                "catalogo de premios",
+                "descuentos en comercios",
+                "programa viajero",
+                "beneficios exclusivos",
+                "cliente vip"
+            ],
+            "responses": [
+                "Nuestro programa de fidelidad ofrece: 1) Puntos por compras (1 punto = 1 BOB), 2) Cashback de hasta 2% en compras seleccionadas, 3) Descuentos en comercios aliados, 4) Beneficios especiales para clientes premium. Consulta el catálogo completo en la app."
+            ]
+        },
+        {
+            "tag": "educacion_financiera",
+            "patterns": [
+                "como ahorrar dinero",
+                "consejos financieros",
+                "administrar mi dinero",
+                "tips de ahorro",
+                "mejorar mis finanzas",
+                "planificacion financiera",
+                "presupuesto personal",
+                "cursos de finanzas",
+                "talleres financieros",
+                "charlas del banco",
+                "aprender sobre inversiones",
+                "educacion financiera gratis",
+                "consejos de ahorro",
+                "manejo de deudas",
+                "finanzas personales",
+                "capacitacion financiera",
+                "seminarios gratuitos",
+                "blog financiero",
+                "videos educativos",
+                "guias financieras"
+            ],
+            "responses": [
+                "Ofrecemos educación financiera gratuita: 1) Cursos online en nuestra plataforma, 2) Talleres mensuales en sucursales, 3) Blog con consejos financieros, 4) Asesoría personalizada para clientes, 5) Videos y guías descargables. Visita www.bancodigital.com.bo/educacion-financiera"
+            ]
+        },
+        {
+            "tag": "impuestos_declaraciones",
+            "patterns": [
+                "certificado de impuestos",
+                "declaracion de intereses",
+                "impuestos bancarios",
+                "retencion de impuestos",
+                "certificado de retenciones",
+                "impuestos por prestamos",
+                "impuestos por inversiones",
+                "declaracion de cuenta",
+                "informacion para impuestos",
+                "documento para renta",
+                "certificado fiscal",
+                "formulario de impuestos",
+                "impuestos anuales",
+                "declaracion anual",
+                "comprobante fiscal",
+                "impuestos de intereses",
+                "reporte tributario",
+                "documentos fiscales",
+                "certificado de intereses",
+                "constancia fiscal"
+            ],
+            "responses": [
+                "Proporcionamos certificados de intereses y retenciones para declaraciones de impuestos sin costo. Disponibles en la app o sucursales. Para certificados especiales (5 USD), solicitarlos con 48 horas de anticipación. Incluimos desglose detallado de intereses ganados y retenciones aplicadas."
+            ]
+        },
+        {
+            "tag": "seguros_bancarios",
+            "patterns": [
+                "seguro de tarjeta",
+                "seguro de cuenta",
+                "proteccion contra fraude",
+                "seguro de vida credito",
+                "seguros bancarios",
+                "proteccion de cuenta",
+                "seguro de desgravamen",
+                "costos de seguros",
+                "activar seguro",
+                "cancelar seguro",
+                "cobertura de seguros",
+                "que cubre el seguro",
+                "seguro contra robo",
+                "seguro de saldo",
+                "proteccion total",
+                "asistencia de seguros",
+                "reclamacion de seguro",
+                "poliza de seguro",
+                "beneficios del seguro",
+                "seguro opcional"
+            ],
+            "responses": [
+                "Ofrecemos seguros bancarios: 1) Protección de tarjetas (3 USD/mes), 2) Seguro de vida crédito, 3) Desgravamen para préstamos, 4) Protección contra fraudes. Todos incluyen cobertura 24/7, asistencia inmediata y proceso de reclamos simplificado."
+            ]
+        },
+        {
+            "tag": "problemas_tecnicos",
+            "patterns": [
+                "error en la app",
+                "app no funciona",
+                "problema con transferencia",
+                "error al pagar",
+                "falla en el sistema",
+                "no puedo hacer transferencia",
+                "error en cajero",
+                "tarjeta no funciona",
+                "problema con token",
+                "error de conexion",
+                "pantalla en blanco",
+                "error de sistema",
+                "app se cierra",
+                "error de validacion",
+                "codigo de error",
+                "problema de acceso",
+                "falla de seguridad",
+                "error de actualizacion",
+                "sistema caido",
+                "error desconocido"
+            ],
+            "responses": [
+                "Para problemas técnicos: 1) Reinicia la app/navegador, 2) Verifica tu conexión, 3) Actualiza la app si es necesario, 4) Si persiste, contacta soporte técnico 24/7 al 800-10-8000 o soporte@bancodigital.com.bo. Tiempo promedio de resolución: 15-30 minutos."
+            ]
+        }
+    ]
+}

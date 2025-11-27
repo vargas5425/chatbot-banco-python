@@ -1,0 +1,37 @@
+# Entorno virtual
+venv/
+env/
+
+# Archivos de base de datos
+data/bank_chatbot.db
+*.db
+*.sqlite3
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de modelo grandes (opcional)
+data/model/chatbot_model.h5
+
+# Variables de entorno
+.env
+.env.local
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Archivos de modelo de TensorFlow
+*.h5
+*.keras
+data/model/
+
+# Logs
+*.log
